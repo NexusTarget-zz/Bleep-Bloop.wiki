@@ -7,7 +7,6 @@ Please read the readme.txt file as it provides the command line user and passwor
 
 If errors do pop up during running this program please hesitate to contact me before 10am as i haven't had a morning cup of coffee xD
 
-DOWNLOAD ====>
+DOWNLOAD ====> https://www.dropbox.com/s/m0ox9reayasm321/RPi%20Emu.rar?dl=0
 
-All rights of this emulator go to the creators:
-https://sourceforge.net/projects/rpiqemuwindows
+All rights of this emulator go to the creators, i did not create this emulator however i did tinker xD
